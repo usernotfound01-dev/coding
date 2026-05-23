@@ -1,0 +1,44 @@
+print('welcome to the quiz')
+score = 0
+
+print('What is the capital of Nigeria?')
+print('A. England')
+print('B. LA')
+print('C. Lagos')
+
+choice = input("Enter your answer: ").upper()
+
+if choice == 'C':
+    print('correct')
+    score+=1
+else:
+    print('incorrect')
+
+
+print('Which fruit is better?')
+print('A. Apple')
+print('B. Orange')
+print('C. Grapes')
+
+choice = input("Enter your answer: ").upper()
+
+if choice == 'A':
+    print('correct')
+    score+=1
+else:
+    print('incorrect')
+ 
+print('Which food is healthy?')
+print('A.cabbage')
+print('B. pizza')
+print('C. coke')
+
+choice = input("Enter your answer: ").upper()
+
+if choice == 'A':
+    print('correct')
+    score+=1
+else:
+    print('incorrect')
+    
+print('your final scores are....',score)
